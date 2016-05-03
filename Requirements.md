@@ -7,7 +7,7 @@
 
 ###Use cases#
 
-* [[Login|UC-Login]]
+* [[Login|Use-Case:-Login]]
 * [[Logout|UC-Logout]]
 * [[Registration|UC-Registration]]
 * [[Save connection|UC-Save-connection]]
