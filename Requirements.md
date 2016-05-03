@@ -8,8 +8,8 @@
 ###Use cases#
 
 * [[Login|Use-Case:-Login]]
-* [[Logout|UC-Logout]]
-* [[Registration|UC-Registration]]
-* [[Save connection|UC-Save-connection]]
-* [[Delete connection|UC-Delete-connection]]
-* [[Execute SQL|UC-Execute-SQL]]
+* [[Logout|Use-Case:-Logout]]
+* [[Registration|Use-Case:-Registration]]
+* [[Save connection|Use-Case:-Save-connection]]
+* [[Delete connection|Use-Case:-Delete-connection]]
+* [[Execute SQL|Use-Case:-Execute-SQL]]
