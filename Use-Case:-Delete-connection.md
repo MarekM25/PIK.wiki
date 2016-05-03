@@ -10,9 +10,9 @@ This use case describes how a user can delete a connection to the database.
 * The system deletes the connection. 
 
 ###Alternative Flows#
-#####Canceling deletion#
+#####Cancelling deletion#
 
-If in the Basic Flow the user does not confirm the deletion, the process is canceled and the use case ends.
+If in the Basic Flow the user does not confirm the deletion, the process is cancelled and the use case ends.
 
 ###Pre-Conditions#
 The user is already logged in the system.
