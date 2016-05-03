@@ -1,14 +1,14 @@
-##Layers#
+###Layers#
 
-####Presentation layer#
+#####Presentation layer#
 * com.databasemanager.web
 
-####Business logic layer#
+#####Business logic layer#
 * com.databasemanager.domain
 
-####Data access layer#
+#####Data access layer#
 * com.databasemanager.persistence
 * Hibernate ORM
 
 
-##Diagram##
+###Diagram##
