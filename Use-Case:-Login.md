@@ -9,7 +9,7 @@ This use case describes how a user logs into the application.
 * The system validates the entered name and password and logs the user into the system. 
 
 ###Alternative Flows#
-####Invalid Name / Password#
+#####Invalid Name / Password#
 
 If in the Basic Flow the user enters an invalid name and/or password, the system displays an error message. The user can choose to either return to the beginning of the Basic Flow or cancel the login, at which point the use case ends.
 
