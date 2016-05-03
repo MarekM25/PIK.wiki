@@ -1,10 +1,10 @@
-#Project configuration#
+###Project configuration#
 
 1. Download and install IntellijIDEA
 2. Checkout project from repository: https://github.com/MarekM25/PIK
 
 
-#Building project#
+##Building project#
 
 1. In IntellijIDEA navigate to View -> Tool Windows > Maven Project
 2. Select: Execute Maven Goal
