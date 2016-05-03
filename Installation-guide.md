@@ -4,7 +4,7 @@
 2. Checkout project from repository: https://github.com/MarekM25/PIK
 
 
-##Building project#
+###Building project#
 
 1. In IntellijIDEA navigate to View -> Tool Windows > Maven Project
 2. Select: Execute Maven Goal
@@ -12,7 +12,7 @@
 4. Open the following url in a web browser: localhost:8080
 
 
-#Database configuration#
+###Database configuration#
 
 1. Start database server
 2. Create database and user
