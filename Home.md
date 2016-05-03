@@ -1,4 +1,4 @@
-###Welcome to the PIK wiki!#
+####Welcome to the PIK wiki!#
 
 1. [[Installation guide|Installation-guide]]
 2. [[Architecture]]
