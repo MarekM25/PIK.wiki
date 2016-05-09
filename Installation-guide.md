@@ -23,7 +23,7 @@
 1. In command line go to the project directory
 2. Create an executable war file. Type in command line: mvn clean package
 3. War file is located in /target directory. In command line go to the /target directory.
-4. Run application from war file. Type in command line: java -jar you_war_file.war e.g. java -jar databasemanager-0.0.1-SNAPSHOT.war
+4. Run the application from war file. Type in command line: java -jar you_war_file.war e.g. java -jar databasemanager-0.0.1-SNAPSHOT.war
 
 ###Database configuration#
 
