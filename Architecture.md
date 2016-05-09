@@ -15,3 +15,4 @@
 ![Layers](https://raw.githubusercontent.com/MarekM25/PIK/master/layers.jpg)
 
 ###Database model###
+![model](https://raw.githubusercontent.com/MarekM25/PIK/master/Documents/model.png)
