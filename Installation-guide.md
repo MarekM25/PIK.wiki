@@ -27,6 +27,6 @@
 
 ###Database configuration#
 
-1. Start database server
-2. Create database and user
+1. Start MySql server
+2. Create database and user account entity.
 3. Enter database configuration in resources/application.properties
